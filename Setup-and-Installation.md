@@ -1,4 +1,4 @@
-The source code and documentation for my personal website and blog. Personal projects, blog posts, thoughts, etc are all aggregated here.
+Here you will find instructions on how to build the project locally, using `localhost` to view it.
 
 ### Installing Jekyll and Building Locally
 Before continuing, you must ensure that Jekyll and Ruby are installed. Execute the following in your BASH terminal before attempting to run the site locally:
