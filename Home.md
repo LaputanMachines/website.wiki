@@ -8,11 +8,11 @@ Excluding miscellaneous documents (such as this one, the following tree outlines
 |   └── ...                        # Header, footer, navigation bar, etc
 ├── _layouts                       # Defined template markup (e.g. main)
 │   └──  main.html                 # Main markup for index/blog/projects pages
-├── _posts                         # Raw posts written in markdown (e.g. 2017-09-18-test-post.md)
+├── _posts                         # Raw posts written in markdown
 │   └── ...                        # List of posts, written in markdown
 ├── _sites                         # Compiled site, built with the above rules
 │   └── ...                        # Final (i.e. compiled) site markup and styles
-├── assets                         # Images, icons, and the like (e.g. image-logo.png)
+├── assets                         # Images, icons, and the like
 │   ├── image-logo.png             # The site's logo image (i.e. favicon)
 │   ├── image-site-banner.png      # The site's banner image (i.e. og-image)
 │   └── ...                        # Any other project/showcase images
