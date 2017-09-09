@@ -9,4 +9,15 @@ title: TITLE OF POST
 category: CATEGORY OF POST
 excerpt: THE FIRST TWO LINES FROM THE POST BODY
 ---
+
+This is content. This will render a paragraph.
+
+This is another paragraph separated by whitespace.
+
+![An Image](Image URL) 
+<figcaption>Fig##. This is the figcaption for the above image.</figcaption>
+
+This is a final paragraph. 
+
+> This is a blockquote.
 ```
