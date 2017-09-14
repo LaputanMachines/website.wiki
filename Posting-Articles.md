@@ -6,7 +6,7 @@ Every post should be a Markdown file. It should be named `YYYY-MM-DD-TITLE-OF-PO
 ---
 layout: post
 title: TITLE OF POST
-category: CATEGORY OF POST
+category: CATEGORY OF POST (either "post" or "project")
 excerpt: THE FIRST TWO LINES FROM THE POST BODY
 ---
 
