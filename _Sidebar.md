@@ -1,5 +1,3 @@
-**Table of Contents**
-The layout of the wiki pages.
 * **Overview**
   * [Home](https://github.com/FlatlanderWoman/portfolio/wiki)
 * **Contribution**
